@@ -1,0 +1,440 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Barbearia Apex - agende cortes e barba com visual tradicional de barbearia e agenda digital eficiente.">
+    <title>Barbearia Apex</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#inicio" class="skip-link">Pular para o conteúdo principal</a>
+    <div class="neon-bar"></div>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="#inicio">
+                <div class="brand-mark">
+                    <span class="brand-icon">✂️</span>
+                </div>
+                <div>
+                    <span class="brand-title">Barbearia Apex</span>
+                    <small class="brand-subtitle">Estilo & Tradição</small>
+                </div>
+            </a>
+            <nav class="nav-links" aria-label="Navegação principal">
+                <a href="#sobre">Sobre</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#destaques">Destaques</a>
+                <a href="#galeria">Galeria</a>
+                <a href="#agenda">Agenda</a>
+                <a href="#contato">Contato</a>
+                <a href="#faq">FAQ</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div class="hero-bg">
+                <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" alt="Ambiente da barbearia" loading="lazy">
+            </div>
+            <div class="container hero-grid">
+                <div class="hero-copy animate-in">
+                    <span class="eyebrow">Barbearia Clássica</span>
+                    <h1>Corte perfeito, barba impecável</h1>
+                    <p>Reserve seu horário com o barbeiro, evite filas e tenha atendimento personalizado em um ambiente inspirado na tradição dos melhores salões masculinos.</p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="#agenda">Agendar agora</a>
+                        <a class="btn btn-outline" href="#servicos">Ver serviços</a>
+                    </div>
+                    <div class="hero-features">
+                        <article>
+                            <strong>Tradição</strong>
+                            <p>Cortes clássicos com técnica artesanal.</p>
+                        </article>
+                        <article>
+                            <strong>Agenda digital</strong>
+                            <p>Horários bloqueados aparecem instantaneamente.</p>
+                        </article>
+                        <article>
+                            <strong>Sem espera</strong>
+                            <p>Reserva rápida direto no navegador.</p>
+                        </article>
+                    </div>
+                </div>
+                <div class="hero-card animate-in delay-1">
+                    <div class="hero-card-top">
+                        <div class="pole-icon">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <div>
+                            <small>Agenda do dia</small>
+                            <h2>Horários disponíveis</h2>
+                        </div>
+                    </div>
+                    <div class="hero-schedule">
+                        <div class="schedule-chip available">09:00</div>
+                        <div class="schedule-chip busy">10:00</div>
+                        <div class="schedule-chip available">11:00</div>
+                        <div class="schedule-chip busy">12:00</div>
+                        <div class="schedule-chip available">13:00</div>
+                        <div class="schedule-chip available">14:00</div>
+                    </div>
+                    <p class="hero-note">Selecione qualquer horário disponível na agenda abaixo e confirme sua reserva.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section about" id="sobre">
+            <div class="container section-grid">
+                <div class="about-copy animate-in">
+                    <span class="eyebrow">Sobre nós</span>
+                    <h2>Tradição, precisão e atendimento exclusivo</h2>
+                    <p>Na Barbearia Apex o foco é oferecer cortes com estilo, barba impecável e uma experiência que une o clássico ao moderno.</p>
+                </div>
+                <div class="info-cards animate-in delay-1">
+                    <article>
+                        <h3>Artesanato no corte</h3>
+                        <p>Cada corte é preparado com técnica e atenção total ao seu estilo.</p>
+                    </article>
+                    <article>
+                        <h3>Agenda organizada</h3>
+                        <p>Horários ocupados ficam claros, evitando confusão e atrasos.</p>
+                    </article>
+                    <article>
+                        <h3>Ambiente exclusivo</h3>
+                        <p>Um espaço pensado para o cliente relaxar enquanto fica no melhor visual.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section services" id="servicos">
+            <div class="container">
+                <div class="section-head animate-in">
+                    <span class="eyebrow">Serviços</span>
+                    <h2>O que oferecemos</h2>
+                    <p>Selecionamos os serviços mais desejados para você chegar no seu melhor look.</p>
+                </div>
+                <div class="service-grid animate-in delay-1">
+                    <article class="service-card">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M14.7 6.3a1 1 0 0 0-1.4 1.4l1.6 1.6a1 1 0 0 0 1.4-1.4l-1.6-1.6z"/>
+                                <path d="M22 12c0 5.52-4.48 10-10 10S2 17.52 2 12 6.48 2 12 2s10 4.48 10 10z"/>
+                                <path d="M12 6v6l4 2"/>
+                            </svg>
+                        </div>
+                        <h3>Corte masculino</h3>
+                        <p>Corte clássico, degradê e acabamento com navalha.</p>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                        </div>
+                        <h3>Barba & navalha</h3>
+                        <p>Design de barba, contorno limpo e hidratação.</p>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                        </div>
+                        <h3>Combo completo</h3>
+                        <p>Corte + barba com estilo completo e atendimento tranquilo.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section highlights" id="destaques">
+            <div class="container">
+                <div class="section-head animate-in">
+                    <span class="eyebrow">Destaques</span>
+                    <h2>Por que escolher a Apex?</h2>
+                    <p>Oferecemos uma experiência única com qualidade e tradição.</p>
+                </div>
+                <div class="highlights-grid animate-in delay-1">
+                    <div class="highlight-card">
+                        <div class="highlight-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                        </div>
+                        <h3>Qualidade Premium</h3>
+                        <p>Produtos de alta qualidade e técnicas tradicionais para resultados excepcionais.</p>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <polyline points="12,6 12,12 16,14"/>
+                            </svg>
+                        </div>
+                        <h3>Rapidez</h3>
+                        <p>Atendimento eficiente sem comprometer a qualidade, respeitando seu tempo.</p>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                            </svg>
+                        </div>
+                        <h3>Atendimento Personalizado</h3>
+                        <p>Cada cliente é único, e nosso serviço é adaptado às suas necessidades.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section gallery" id="galeria">
+            <div class="container">
+                <div class="section-head animate-in">
+                    <span class="eyebrow">Galeria</span>
+                    <h2>Nossos Trabalhos</h2>
+                    <p>Veja alguns exemplos dos nossos cortes e estilos.</p>
+                </div>
+                <div class="gallery-grid animate-in delay-1">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Corte masculino clássico" loading="lazy">
+                        <p>Corte clássico</p>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Barba bem feita" loading="lazy">
+                        <p>Barba impecável</p>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Combo corte e barba" loading="lazy">
+                        <p>Combo completo</p>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Corte moderno" loading="lazy">
+                        <p>Corte moderno</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section testimonials" id="depoimentos">
+            <div class="container">
+                <div class="section-head animate-in">
+                    <span class="eyebrow">Depoimentos</span>
+                    <h2>O que nossos clientes dizem</h2>
+                    <p>Veja o que nossos clientes têm a dizer sobre a experiência na Barbearia Apex.</p>
+                </div>
+                <div class="testimonials-grid animate-in delay-1">
+                    <article class="testimonial-card">
+                        <p>"Excelente atendimento! O barbeiro é muito profissional e o ambiente é incrível. Recomendo!"</p>
+                        <cite>João Silva</cite>
+                    </article>
+                    <article class="testimonial-card">
+                        <p>"Corte perfeito e barba impecável. Sempre saio satisfeito. Voltarei sempre!"</p>
+                        <cite>Carlos Mendes</cite>
+                    </article>
+                    <article class="testimonial-card">
+                        <p>"Agenda online facilita muito. Nunca mais perdi tempo esperando. Serviço top!"</p>
+                        <cite>Pedro Santos</cite>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section faq" id="faq">
+            <div class="container">
+                <div class="section-head animate-in">
+                    <span class="eyebrow">Perguntas Frequentes</span>
+                    <h2>Dúvidas Comuns</h2>
+                    <p>Respostas para as perguntas mais frequentes sobre nossos serviços.</p>
+                </div>
+                <div class="faq-grid animate-in delay-1">
+                    <details class="faq-item">
+                        <summary>Como faço para agendar um horário?</summary>
+                        <p>Você pode agendar diretamente no site selecionando a data e horário disponível, preenchendo o formulário com seu nome e telefone.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Posso cancelar ou alterar meu agendamento?</summary>
+                        <p>Sim, entre em contato conosco pelo telefone para cancelar ou alterar seu horário com antecedência.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Quais serviços vocês oferecem?</summary>
+                        <p>Oferecemos corte masculino, barba e navalha, e combo completo de corte + barba.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Qual é o horário de funcionamento?</summary>
+                        <p>Segunda a sexta: 9h às 18h. Sábado: 8h às 16h. Domingo: fechado.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Como chegar na barbearia?</summary>
+                        <p>Estamos localizados na Rua das Tesouras, 123, Centro. Use o mapa no Google ou Waze para nos encontrar.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Vocês aceitam cartão?</summary>
+                        <p>Sim, aceitamos cartão de crédito, débito e dinheiro.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="section schedule" id="agenda">
+            <div class="container">
+                <div class="section-head animate-in">
+                    <span class="eyebrow">Agendamento</span>
+                    <h2>Reserve seu horário disponível</h2>
+                    <p>Escolha a data, selecione um horário livre e confirme seu agendamento.</p>
+                </div>
+                <div class="schedule-grid animate-in delay-1">
+                    <form id="bookingForm" class="booking-form" aria-label="Formulário de agendamento">
+                        <label for="clientName">Nome completo</label>
+                        <input type="text" id="clientName" name="clientName" placeholder="Seu nome" required>
+
+                        <label for="clientPhone">Telefone</label>
+                        <input type="tel" id="clientPhone" name="clientPhone" placeholder="(21) 99999-9999" required>
+
+                        <label for="bookingDate">Data</label>
+                        <select id="bookingDate" name="bookingDate" required></select>
+
+                        <label>Horários disponíveis</label>
+                        <div id="timeGrid" class="time-grid" role="listbox" aria-label="Horários disponíveis"></div>
+                        <input type="hidden" id="bookingTime" name="bookingTime" required>
+                        <div class="selected-time" id="selectedTimeLabel">Nenhum horário selecionado</div>
+
+                        <button type="submit" class="btn btn-primary">Confirmar agendamento</button>
+                        <p id="bookingMessage" class="message"></p>
+                    </form>
+                    <aside class="booking-status">
+                        <div class="status-head">
+                            <span class="eyebrow">Status</span>
+                            <h3>Horários do dia</h3>
+                        </div>
+                        <div id="timesList" class="times-list" aria-live="polite"></div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <section class="section admin" id="barbeiro">
+            <div class="container">
+                <div class="section-head animate-in">
+                    <span class="eyebrow">Barbeiro</span>
+                    <h2>Acesso restrito à agenda</h2>
+                    <p>Somente o barbeiro pode acessar a lista de reservas e revisar os horários ocupados.</p>
+                </div>
+                <div class="admin-grid animate-in delay-1">
+                    <div class="admin-panel" id="barberLoginPanel">
+                        <h3>Login do barbeiro</h3>
+                        <form id="barberLoginForm" aria-label="Login do barbeiro">
+                            <label for="barberPassword">Senha</label>
+                            <input type="password" id="barberPassword" name="barberPassword" placeholder="Digite a senha" required>
+                            <button type="submit" class="btn btn-secondary">Entrar</button>
+                        </form>
+                    </div>
+                    <div class="admin-panel hidden" id="barberDashboard">
+                        <div class="admin-header">
+                            <h3>Agenda do barbeiro</h3>
+                            <button id="barberLogout" class="btn btn-outline">Sair</button>
+                        </div>
+                        <div class="admin-summary">
+                            <p><strong id="totalBookings">0</strong> agendamentos</p>
+                            <p><strong id="todayBookings">0</strong> para hoje</p>
+                        </div>
+                        <div id="bookingList" class="booking-list" aria-live="polite"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <section class="section contact" id="contato">
+        <div class="container">
+            <div class="section-head animate-in">
+                <span class="eyebrow">Contato</span>
+                <h2>Entre em contato conosco</h2>
+                    <p>Visite-nos ou envie uma mensagem para agendar seu horário.</p>
+                </div>
+                <div class="contact-content animate-in delay-1">
+                    <div class="contact-info">
+                        <article class="contact-card">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                    <circle cx="12" cy="10" r="3"/>
+                                </svg>
+                            </div>
+                            <h3>Localização</h3>
+                            <p>Rua das Tesouras, 123<br>Centro, Cidade - Estado</p>
+                        </article>
+                        <article class="contact-card">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                </svg>
+                            </div>
+                            <h3>Telefone</h3>
+                            <p>(21) 99999-9999</p>
+                        </article>
+                        <article class="contact-card">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                                    <line x1="16" y1="2" x2="16" y2="6"/>
+                                    <line x1="8" y1="2" x2="8" y2="6"/>
+                                    <line x1="3" y1="10" x2="21" y2="10"/>
+                                </svg>
+                            </div>
+                            <h3>Horário de Funcionamento</h3>
+                            <p>Segunda a Sexta: 9h às 18h<br>Sábado: 8h às 16h</p>
+                        </article>
+                    </div>
+                    <form class="contact-form" action="#" method="post" aria-label="Formulário de contato">
+                        <h3>Envie uma mensagem</h3>
+                        <label for="contactName">Nome</label>
+                        <input type="text" id="contactName" name="contactName" placeholder="Seu nome" required>
+
+                        <label for="contactEmail">Email</label>
+                        <input type="email" id="contactEmail" name="contactEmail" placeholder="seu@email.com" required>
+
+                        <label for="contactMessage">Mensagem</label>
+                        <textarea id="contactMessage" name="contactMessage" placeholder="Sua mensagem" rows="4" required></textarea>
+
+                        <button type="submit" class="btn btn-primary">Enviar mensagem</button>
+                        <p id="contactMessageResponse" class="message"></p>
+                    </form>
+        <div class="container footer-inner">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="brand-mark">
+                        <span class="brand-icon">✂️</span>
+                    </div>
+                    <div>
+                        <span class="brand-title">Barbearia Apex</span>
+                        <small class="brand-subtitle">Estilo & Tradição</small>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <a href="#sobre">Sobre</a>
+                    <a href="#servicos">Serviços</a>
+                    <a href="#destaques">Destaques</a>
+                    <a href="#galeria">Galeria</a>
+                    <a href="#agenda">Agenda</a>
+                    <a href="#contato">Contato</a>
+                    <a href="#faq">FAQ</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+                    <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.017 0C8.396 0 7.966.021 6.677.072 5.393.124 4.434.245 3.64.446c-.795.201-1.474.468-2.153.847C.808.824.45 1.082.192 1.76c-.379.679-.646 1.358-.847 2.153C-.088 5.7-.109 6.13 0 9.751c.021 3.621.072 4.051.124 5.34.052.283.102.544.191.8.201.795.468 1.474.847 2.153.358.678.716.936 1.394 1.214.679.379 1.358.646 2.153.847.256.089.517.139.8.191.283.052.653.103 1.066.124 3.621.021 4.051.042 7.672 0 .372-.021.742-.052 1.025-.103.283-.052.544-.102.8-.191.795-.201 1.474-.468 2.153-.847.678-.358.936-.716 1.214-1.394.379-.679.646-1.358.847-2.153.089-.256.139-.517.191-.8.052-.283.103-.653.124-1.066.021-3.621.042-4.051 0-7.672-.021-3.621-.072-4.051-.124-5.34-.052-.283-.102-.544-.191-.8-.201-.795-.468-1.474-.847-2.153C22.918.824 22.56.566 21.882.308c-.679-.379-1.358-.646-2.153-.847-.256-.089-.517-.139-.8-.191C16.051.072 15.621.021 12 0zM12.017 2.25c3.539 0 3.959.014 5.358.078.276.013.591.058.876.139.553.156 1.056.361 1.542.847.486.486.691.989.847 1.542.081.285.126.6.139.876.064 1.399.078 1.819.078 5.358s-.014 3.959-.078 5.358c-.013.276-.058.591-.139.876-.156.553-.361 1.056-.847 1.542-.486.486-.989.691-1.542.847-.285.081-.6.126-.876.139-1.399.064-1.819.078-5.358.078s-3.959-.014-5.358-.078c-.276-.013-.591-.058-.876-.139-.553-.156-1.056-.361-1.542-.847-.486-.486-.691-.989-.847-1.542-.081-.285-.126-.6-.139-.876-.064-1.399-.078-1.819-.078-5.358s.014-3.959.078-5.358c.013-.276.058-.591.139-.876.156-.553.361-1.056.847-1.542.486-.486.989-.691 1.542-.847.285-.081.6-.126.876-.139C8.058 2.264 8.478 2.25 12.017 2.25zM12.017 6.75c-3.657 0-6.617 2.96-6.617 6.617S8.36 20.984 12.017 20.984c3.657 0 6.617-2.96 6.617-6.617S15.674 6.75 12.017 6.75zm0 10.904c-2.364 0-4.287-1.923-4.287-4.287s1.923-4.287 4.287-4.287 4.287 1.923 4.287 4.287-1.923 4.287-4.287 4.287zm6.517-11.904c-.806 0-1.46-.654-1.46-1.46s.654-1.46 1.46-1.46 1.46.654 1.46 1.46-.654 1.46-1.46 1.46z"/></svg></a>
+                    <a href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.465 3.488"/></svg></a>
+                </div>
+            </div>
+            <p>© 2023 Barbearia Apex. Todos os direitos reservados. Agendamentos salvos localmente no navegador.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
